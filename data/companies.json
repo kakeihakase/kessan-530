@@ -12128,26 +12128,72 @@
      "id": "331-9506",
      "name": "東北電力",
      "code": "9506",
-     "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "東北地盤の電力。 売上高2兆3,724億円。",
+     "group": "電気業",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "東北地盤の大手電力。発電・販売事業と送配電事業（東北電力ネットワーク）を中心に展開し、女川原子力発電所を持つ。",
      "metrics": {
-      "revenue": "売上高2兆3,724億円"
+      "revenue": "23,724.2億円",
+      "operatingProfit": "1,603.8億円",
+      "operatingMargin": "6.8%",
+      "netIncome": "849.8億円",
+      "equityRatio": "19.4%",
+      "operatingCF": "3,701.6億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は2兆8,178億円→2兆6,449億円→2兆3,724億円、営業利益は3,223億円（利益率11.4%）→2,803億円→1,604億円（6.8%）と、2026年3月期も減収・減益となった。経常利益は1,264億円、純利益は850億円だった。会社は、女川原子力発電所2号機の安定稼働による収益改善があった一方、小売競争の激化による販売電力量の減少、インフレ等による固定費の増加、金利上昇等による支払利息の増加、電力先渡取引等の時価評価影響等があったこと等を説明している。自己資本比率は15.4%→18.3%→19.4%と回復が続くが電力大手各社より低く、営業CFは3,702億円で投資CFの流出3,757億円とほぼ同水準だった。背景には、燃料価格と燃料費調整制度のタイムラグ、原子力の稼働状況が収支を左右しつつ、財務基盤の回復が途上にある構造がある。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "販売電力量と燃料費調整のタイムラグ影響、女川2号機の稼働状況、自己資本比率の回復ペース。",
      "sources": [
       {
        "title": "電力会社 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://www.kigyo-kenkyu-note.com/industry/denryoku/"
+      },
+      {
+       "title": "東北電力 2026年3月期 決算短信〔日本基準〕（連結）",
+       "date": "2026-04-30",
+       "url": "https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20260428513928/010120260428513928.pdf"
+      },
+      {
+       "title": "LIMO＆ファイナンス「東北電力（9506）の業績・財務」（EDINET有価証券報告書ベース集計）",
+       "date": "2026-12-26",
+       "url": "https://finance.limo.media/stocks/9506/financials"
       }
      ],
-     "rank": 5
+     "rank": 5,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 28178.1,
+       "operatingProfit": 3222.6,
+       "operatingMargin": 11.4,
+       "netIncome": 2261.0,
+       "equityRatio": 15.4,
+       "operatingCF": 4501.6
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 26449.1,
+       "operatingProfit": 2803.3,
+       "operatingMargin": 10.6,
+       "netIncome": 1828.1,
+       "equityRatio": 18.3,
+       "operatingCF": 4103.3
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 23724.2,
+       "operatingProfit": 1603.8,
+       "operatingMargin": 6.8,
+       "netIncome": 849.8,
+       "equityRatio": 19.4,
+       "operatingCF": 3701.6
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）、operatingMarginは営業利益÷revenueで算出。netIncomeは親会社株主に帰属する当期純利益。revenueは売上高（営業収益）。経常利益は2,919.4億円→2,567.3億円→1,264.1億円（電力・ガスは持分法損益等を含む経常利益も併せて見る）。3期目の数値は決算短信・有価証券報告書、1〜2期目は決算短信・有価証券報告書ベースの集計（LIMO＆ファイナンス、EDINET有価証券報告書ベース）を用いた部分があるため、一次資料との突合が望ましい。"
     }
    ]
   },
@@ -12422,51 +12468,143 @@
      "id": "341-9536",
      "name": "西部ガスホールディングス",
      "code": "9536",
-     "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "九州地盤の都市ガス。 売上高2,618億円（2026年3月期）。",
+     "group": "ガス業",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "九州地盤の都市ガス事業を中核とする持株会社。ガス、LPG、電力・その他エネルギー、不動産等の事業を展開する。",
      "metrics": {
-      "revenue": "売上高2,618億円（2026年3月期）"
+      "revenue": "2,618.2億円",
+      "operatingProfit": "124.6億円",
+      "operatingMargin": "4.8%",
+      "netIncome": "71.5億円",
+      "equityRatio": "24.7%",
+      "operatingCF": "253.3億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は2,563億円→2,544億円→2,618億円、営業利益は97億円（利益率3.8%）→105億円→125億円（4.8%）と、2026年3月期は増収・増益となった。経常利益は126億円、純利益は71億円だった。会社は、都市ガス販売量は減りガス事業は減収となったが、ひびきLNG基地の減価償却費減少等でガス事業のセグメント利益が増えたこと、電力販売事業や国際エネルギー事業の販売量増加等で電力・その他エネルギー事業が増収・増益となったこと、不動産事業は分譲マンション販売価格の上昇等で増収となったが海外事業の売上原価増加等で減益となったこと等を説明している。自己資本比率は22.8%→23.2%→24.7%と上がったがガス大手各社より低く、営業CFは253億円で投資CFの流出338億円を下回った。背景には、原料費調整制度の期ずれ（タイムラグ）がガス事業の期間損益を左右しつつ、電力・不動産等の非ガス事業の比重が高まっている構造がある。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "原料費調整のタイムラグ影響の方向、電力販売事業の収益動向、投資CFと自己資本比率の推移。",
      "sources": [
       {
        "title": "都市ガス 売上高比較（有報集計）",
        "date": "2026-12-21",
        "url": "https://media.campiapp.com/gyoukai/gasu/"
+      },
+      {
+       "title": "西部ガスホールディングス 有価証券報告書 第133期（2025年4月1日〜2026年3月31日）",
+       "date": "2026-06-19",
+       "url": "https://hd.saibugas.co.jp/ir/ir_info/securities/pdf/stocks/133.pdf"
+      },
+      {
+       "title": "LIMO＆ファイナンス「西部ガスホールディングス（9536）の業績・財務」（EDINET有価証券報告書ベース集計）",
+       "date": "2026-12-26",
+       "url": "https://finance.limo.media/stocks/9536/financials"
       }
      ],
-     "rank": 4
+     "rank": 4,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 2563.3,
+       "operatingProfit": 96.7,
+       "operatingMargin": 3.8,
+       "netIncome": 61.5,
+       "equityRatio": 22.8,
+       "operatingCF": 221.2
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 2544.4,
+       "operatingProfit": 105.3,
+       "operatingMargin": 4.1,
+       "netIncome": 63.6,
+       "equityRatio": 23.2,
+       "operatingCF": 385.6
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 2618.2,
+       "operatingProfit": 124.6,
+       "operatingMargin": 4.8,
+       "netIncome": 71.5,
+       "equityRatio": 24.7,
+       "operatingCF": 253.3
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）、operatingMarginは営業利益÷revenueで算出。netIncomeは親会社株主に帰属する当期純利益。revenueは売上高（営業収益）。経常利益は103.8億円→106.1億円→125.8億円（電力・ガスは持分法損益等を含む経常利益も併せて見る）。3期目の数値は決算短信・有価証券報告書、1〜2期目は決算短信・有価証券報告書ベースの集計（LIMO＆ファイナンス、EDINET有価証券報告書ベース）を用いた部分があるため、一次資料との突合が望ましい。"
     },
     {
      "id": "341-9543",
      "name": "静岡ガス",
      "code": "9543",
-     "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "静岡地盤の都市ガス。 売上高2,012億円（2025年12月期）。",
+     "group": "ガス業",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "12月期",
+     "latestPeriod": "2025年12月期",
+     "overview": "静岡地盤の都市ガス。ガス事業のほか、LPG・その他エネルギー（電力販売等）、設備工事・ガス機器販売等の事業を展開する。決算期は12月期で、3月期中心のガス各社とは対象期間がずれる。",
      "metrics": {
-      "revenue": "売上高2,012億円（2025年12月期）"
+      "revenue": "2,012.1億円",
+      "operatingProfit": "140.7億円",
+      "operatingMargin": "7.0%",
+      "netIncome": "100.5億円",
+      "equityRatio": "67.0%",
+      "operatingCF": "345.6億円"
      },
      "peers": [],
-     "commentary": "上場。12月期。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は2,140億円→2,022億円→2,012億円と減る一方、営業利益は183億円（利益率8.6%）→103億円→141億円（7.0%）、経常利益は148億円、純利益は100億円と2025年12月期は減収・増益となった。会社は、原料費調整制度によるガス販売単価の下方調整や電力需給調整市場での収益減等で減収となった一方、長期契約でのLNG調達によりスポット市場での調達を抑制できたことや、原料価格の変動がガス販売単価に反映されるタイムラグの影響等で営業利益が増えたこと等を説明している。自己資本比率は67.0%とガス各社では高く、営業CFは346億円で投資CFの流出330億円を上回った。背景には、原料費調整制度のスライドタイムラグが期間損益を大きく左右する構造があり、会社はタイムラグ等を補正した経常利益（2025年12月期118億円）も併せて示している。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "スライドタイムラグ補正後の経常利益の推移、ガス販売量と電力事業の収益動向、高い自己資本比率のもとでの投資の規模。",
      "sources": [
       {
        "title": "都市ガス 売上高比較（有報集計）",
        "date": "2026-12-21",
        "url": "https://media.campiapp.com/gyoukai/gasu/"
+      },
+      {
+       "title": "静岡ガス 2025年12月期 決算短信〔日本基準〕（連結）",
+       "date": "2026-02-10",
+       "url": "https://monex-open-disclose.ifis.co.jp/ea4/140120260209552812.pdf"
+      },
+      {
+       "title": "LIMO＆ファイナンス「静岡ガス（9543）の業績・財務」（EDINET有価証券報告書ベース集計）",
+       "date": "2026-12-26",
+       "url": "https://finance.limo.media/stocks/9543/financials"
       }
      ],
-     "rank": 5
+     "rank": 5,
+     "history": [
+      {
+       "period": "2023年12月期",
+       "revenue": 2140.0,
+       "operatingProfit": 183.4,
+       "operatingMargin": 8.6,
+       "netIncome": 141.1,
+       "equityRatio": 69.4,
+       "operatingCF": 377.6
+      },
+      {
+       "period": "2024年12月期",
+       "revenue": 2022.4,
+       "operatingProfit": 103.0,
+       "operatingMargin": 5.1,
+       "netIncome": 87.8,
+       "equityRatio": 69.4,
+       "operatingCF": 109.8
+      },
+      {
+       "period": "2025年12月期",
+       "revenue": 2012.1,
+       "operatingProfit": 140.7,
+       "operatingMargin": 7.0,
+       "netIncome": 100.5,
+       "equityRatio": 67.0,
+       "operatingCF": 345.6
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）、operatingMarginは営業利益÷revenueで算出。netIncomeは親会社株主に帰属する当期純利益。revenueは売上高（営業収益）。経常利益は200.6億円→130.8億円→147.7億円（電力・ガスは持分法損益等を含む経常利益も併せて見る）。決算期は12月期で、3月期中心のガス各社とは対象期間がずれる。3期目の数値は決算短信・有価証券報告書、1〜2期目は決算短信・有価証券報告書ベースの集計（LIMO＆ファイナンス、EDINET有価証券報告書ベース）を用いた部分があるため、一次資料との突合が望ましい。"
     }
    ]
   },
@@ -14207,50 +14345,142 @@
      "name": "西日本旅客鉄道",
      "code": "9021",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "JR西日本。 営業収益1兆8,458億円。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "JR西日本。近畿圏・山陽新幹線等の運輸業を中核に、不動産、流通、旅行・地域ソリューション等の事業を展開する。",
      "metrics": {
-      "revenue": "営業収益1兆8,458億円"
+      "revenue": "18,458.4億円",
+      "operatingProfit": "1,980.8億円",
+      "operatingMargin": "10.7%",
+      "netIncome": "1,275.0億円",
+      "equityRatio": "30.3%",
+      "operatingCF": "3,616.3億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "営業収益は1兆6,350億円→1兆7,079億円→1兆8,458億円、営業利益は1,797億円（利益率11.0%）→1,802億円→1,981億円（10.7%）と、2026年3月期は増収・増益となった。経常利益は1,836億円、純利益は1,275億円だった。会社は、大阪・関西万博に伴う利用やインバウンド客の利用等が堅調に推移したこと等を説明している。自己資本比率は29.3%→30.8%→30.3%、営業CFは3,616億円で投資CFの流出2,537億円を上回った。背景には、万博のような一過性の需要要因とインバウンド需要が運輸収入を押し上げる一方、労働力不足やインフレ等によるコスト圧力が続く構造がある。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "万博終了後の運輸収入とインバウンド利用の推移、人件費等のコスト動向、設備投資と自己資本比率の推移。",
      "sources": [
       {
        "title": "JR各社 営業収益比較（集計）",
        "date": "2026-12-21",
        "url": "https://note.com/kigyo_sengokushi/n/nb19fb33d61b0"
+      },
+      {
+       "title": "西日本旅客鉄道 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+       "date": "2026-04-30",
+       "url": "https://www2.jpx.co.jp/disc/90210/081220260430515211_tse-acedjpsm-90210-20260430390210-ixbrl.htm"
+      },
+      {
+       "title": "LIMO＆ファイナンス「西日本旅客鉄道（9021）の業績・財務」（EDINET有価証券報告書ベース集計）",
+       "date": "2026-12-26",
+       "url": "https://finance.limo.media/stocks/9021/financials"
       }
      ],
-     "rank": 3
+     "rank": 3,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 16350.2,
+       "operatingProfit": 1797.5,
+       "operatingMargin": 11.0,
+       "netIncome": 987.6,
+       "equityRatio": 29.3,
+       "operatingCF": 3183.1
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 17079.4,
+       "operatingProfit": 1801.6,
+       "operatingMargin": 10.5,
+       "netIncome": 1139.6,
+       "equityRatio": 30.8,
+       "operatingCF": 2814.3
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 18458.4,
+       "operatingProfit": 1980.8,
+       "operatingMargin": 10.7,
+       "netIncome": 1275.0,
+       "equityRatio": 30.3,
+       "operatingCF": 3616.3
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）、operatingMarginは営業利益÷revenueで算出。netIncomeは親会社株主に帰属する当期純利益。revenueは営業収益。経常利益は1,673.8億円→1,656.7億円→1,836.8億円。3期目の数値は決算短信・有価証券報告書、1〜2期目は決算短信・有価証券報告書ベースの集計（LIMO＆ファイナンス、EDINET有価証券報告書ベース）を用いた部分があるため、一次資料との突合が望ましい。"
     },
     {
      "id": "421-9142",
      "name": "九州旅客鉄道",
      "code": "9142",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "JR九州。不動産・ホテル等も展開。 営業収益5,003億円。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "JR九州。九州の鉄道・バス等の運輸サービスのほか、不動産・ホテル、流通・外食、建設、ビジネスサービス事業を展開する。",
      "metrics": {
-      "revenue": "営業収益5,003億円"
+      "revenue": "5,003.9億円",
+      "operatingProfit": "740.4億円",
+      "operatingMargin": "14.8%",
+      "netIncome": "454.7億円",
+      "equityRatio": "40.4%",
+      "operatingCF": "728.5億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "営業収益は4,204億円→4,544億円→5,004億円、営業利益は471億円（利益率11.2%）→590億円→740億円（14.8%）と、2026年3月期は増収・増益となった。経常利益は740億円、純利益は455億円だった。会社は、運賃・料金改定等により鉄道旅客運輸収入が増えたこと、不動産販売業の収入増等で不動産・ホテルも増収となったこと等を説明しており、セグメント営業利益は運輸サービス240億円、不動産・ホテル344億円だった。自己資本比率は40.4%、営業CFは729億円で投資CFの流出871億円を下回った。背景には、鉄道が集客の基盤となりつつ、利益面では不動産・ホテルが大きな柱になっている構造がある。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "運賃・料金改定後の鉄道旅客運輸収入の推移、不動産販売の案件タイミング、投資CFと自己資本比率の推移。",
      "sources": [
       {
        "title": "JR各社 営業収益比較（集計）",
        "date": "2026-12-21",
        "url": "https://note.com/kigyo_sengokushi/n/nb19fb33d61b0"
+      },
+      {
+       "title": "九州旅客鉄道 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+       "date": "2026-05-11",
+       "url": "https://www2.jpx.co.jp/disc/91420/081220260427512150_tse-acedjpsm-91420-20260511391420-ixbrl.htm"
+      },
+      {
+       "title": "LIMO＆ファイナンス「九州旅客鉄道（9142）の業績・財務」（EDINET有価証券報告書ベース集計）",
+       "date": "2026-12-26",
+       "url": "https://finance.limo.media/stocks/9142/financials"
       }
      ],
-     "rank": 4
+     "rank": 4,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 4204.0,
+       "operatingProfit": 470.9,
+       "operatingMargin": 11.2,
+       "netIncome": 384.4,
+       "equityRatio": 40.5,
+       "operatingCF": 890.3
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 4543.9,
+       "operatingProfit": 589.8,
+       "operatingMargin": 13.0,
+       "netIncome": 436.6,
+       "equityRatio": 40.0,
+       "operatingCF": 966.7
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 5003.9,
+       "operatingProfit": 740.4,
+       "operatingMargin": 14.8,
+       "netIncome": 454.7,
+       "equityRatio": 40.4,
+       "operatingCF": 728.5
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）、operatingMarginは営業利益÷revenueで算出。netIncomeは親会社株主に帰属する当期純利益。revenueは営業収益。経常利益は489.4億円→595.7億円→740.3億円。3期目の数値は決算短信・有価証券報告書、1〜2期目は決算短信・有価証券報告書ベースの集計（LIMO＆ファイナンス、EDINET有価証券報告書ベース）を用いた部分があるため、一次資料との突合が望ましい。"
     },
     {
      "id": "421-u5",
@@ -18219,51 +18449,148 @@
      "id": "561-3086",
      "name": "J.フロント リテイリング",
      "code": "3086",
-     "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "大丸・松坂屋等。 売上高4,451億円（2026年2月期）。",
+     "group": "百貨店",
+     "status": "analyzed",
+     "accounting": "IFRS",
+     "fiscalYearEnd": "2月期",
+     "latestPeriod": "2026年2月期",
+     "overview": "大丸・松坂屋を中核とする百貨店大手の持株会社。百貨店事業のほか、ショッピングセンター（SC）事業、デベロッパー事業等を展開する。決算期は2月期で会計基準はIFRS。",
      "metrics": {
-      "revenue": "売上高4,451億円（2026年2月期）"
+      "revenue": "4,450.9億円",
+      "operatingProfit": "490.1億円",
+      "operatingMargin": "11.0%",
+      "netIncome": "282.8億円",
+      "equityRatio": "36.4%",
+      "operatingCF": "669.9億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上収益は4,070億円→4,419億円→4,451億円と微増だったが、営業利益は430億円（利益率10.6%）→582億円→490億円（11.0%）、事業利益は506億円、純利益は283億円と2026年2月期は減益となった。会社は、百貨店事業で国内顧客売上やSC事業は堅調だった一方、前年度に大きく伸長した百貨店免税売上高が大幅に減少したこと、前年度に計上した子会社化に伴う段階取得に係る差益の反動減があったこと等を説明している。自己資本比率は34.3%→35.2%→36.4%と上がり、営業CFは670億円だった。背景には、インバウンド（免税）需要の変動が百貨店事業の利益を左右し、SC事業等の非百貨店事業が下支えする構造がある。なお売上収益は収益認識基準適用後の金額で、総額売上高（2026年2月期1兆2,905億円）とは定義が異なるため、営業利益率もその前提で読む。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "百貨店事業の免税売上高と国内顧客売上の推移、事業利益と営業利益の差（その他の営業損益）の内訳、SC事業の収益動向。",
      "sources": [
       {
        "title": "百貨店 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://diamond-rm.net/market/accounting/549164/"
+      },
+      {
+       "title": "J.フロント リテイリング 2026年2月期 決算短信〔IFRS〕（連結）（JPX）",
+       "date": "2026-04-14",
+       "url": "https://www2.jpx.co.jp/disc/30860/081220260414503430_tse-acedifsm-30860-20260414330860-ixbrl.htm"
+      },
+      {
+       "title": "J.フロント リテイリング 有価証券報告書 第19期（2025年3月1日〜2026年2月28日）",
+       "date": "2026-05-26",
+       "url": "https://www.j-front-retailing.com/ir/library/pdf/statement/jfr19_r04_shihanki.pdf"
+      },
+      {
+       "title": "LIMO＆ファイナンス「J.フロント リテイリング（3086）の業績・財務」（EDINET有価証券報告書ベース集計）",
+       "date": "2026-12-26",
+       "url": "https://finance.limo.media/stocks/3086/financials"
       }
      ],
-     "rank": 4
+     "rank": 4,
+     "history": [
+      {
+       "period": "2024年2月期",
+       "revenue": 4070.1,
+       "operatingProfit": 430.5,
+       "operatingMargin": 10.6,
+       "netIncome": 299.1,
+       "equityRatio": 34.3,
+       "operatingCF": 906.9
+      },
+      {
+       "period": "2025年2月期",
+       "revenue": 4418.8,
+       "operatingProfit": 582.0,
+       "operatingMargin": 13.2,
+       "netIncome": 414.2,
+       "equityRatio": 35.2,
+       "operatingCF": 858.1
+      },
+      {
+       "period": "2026年2月期",
+       "revenue": 4450.9,
+       "operatingProfit": 490.1,
+       "operatingMargin": 11.0,
+       "netIncome": 282.8,
+       "equityRatio": 36.4,
+       "operatingCF": 669.9
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）、operatingMarginは営業利益÷revenueで算出。IFRSのため経常利益の表示はなく、税引前利益は413.4億円→557.9億円→445.2億円。revenueは売上収益（収益認識に関する会計基準等適用後）、operatingProfitは営業利益。会社独自指標の事業利益（売上総利益－販売費及び一般管理費）は2025年2月期534.9億円→2026年2月期506.0億円。取扱高ベースの総額売上高は2025年2月期12,683億円→2026年2月期12,905億円で、売上収益とは定義が異なる。netIncomeは親会社の所有者に帰属する当期利益。決算期は2月期で、3月期の百貨店各社とは対象期間が1か月ずれる。3期目の数値は決算短信・有価証券報告書、1〜2期目は決算短信・有価証券報告書ベースの集計（LIMO＆ファイナンス、EDINET有価証券報告書ベース）を用いた部分があるため、一次資料との突合が望ましい。"
     },
     {
      "id": "561-8244",
      "name": "近鉄百貨店",
      "code": "8244",
-     "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "近鉄百貨店。 売上高1,255億円（2026年2月期）。",
+     "group": "百貨店",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "2月期",
+     "latestPeriod": "2026年2月期",
+     "overview": "近鉄グループの百貨店。あべのハルカス近鉄本店等を展開し、外商にも力を入れる。決算期は2月期。",
      "metrics": {
-      "revenue": "売上高1,255億円（2026年2月期）"
+      "revenue": "1,254.5億円",
+      "operatingProfit": "67.2億円",
+      "operatingMargin": "5.4%",
+      "netIncome": "37.1億円",
+      "equityRatio": "36.7%",
+      "operatingCF": "152.3億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は1,135億円→1,151億円→1,255億円、営業利益は39億円（利益率3.4%）→54億円→67億円（5.4%）と、2026年2月期は増収・増益となった。経常利益は66億円、純利益は37億円だった。会社は、外商売上が好調に推移したこと等を説明しており、名古屋店閉店に伴う受取補償金や投資有価証券売却益を特別利益に、減損損失や店舗閉鎖損失等を特別損失に計上したことも示している。自己資本比率は32.3%→33.7%→36.7%と上がり、営業CFは152億円だった。背景には、店舗の閉店・改装に伴う一時損益と、外商等の既存事業の伸びが併存する構造がある。なお売上高は収益認識基準適用後の金額であり、取扱高ベースの金額とは定義が異なるため、営業利益率もその前提で読む。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "外商売上の推移、名古屋店閉店に伴う一時損益を除いた純利益の水準、自己資本比率の改善継続。",
      "sources": [
       {
        "title": "百貨店 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://diamond-rm.net/market/accounting/549164/"
+      },
+      {
+       "title": "近鉄百貨店 2026年2月期 決算短信〔日本基準〕（連結）",
+       "date": "2026-04-10",
+       "url": "https://minkabu.jp/news/media_content/2474647.pdf"
+      },
+      {
+       "title": "LIMO＆ファイナンス「近鉄百貨店（8244）の業績・財務」（EDINET有価証券報告書ベース集計）",
+       "date": "2026-12-26",
+       "url": "https://finance.limo.media/stocks/8244/financials"
       }
      ],
-     "rank": 5
+     "rank": 5,
+     "history": [
+      {
+       "period": "2024年2月期",
+       "revenue": 1135.1,
+       "operatingProfit": 39.0,
+       "operatingMargin": 3.4,
+       "netIncome": 27.8,
+       "equityRatio": 32.3,
+       "operatingCF": 101.7
+      },
+      {
+       "period": "2025年2月期",
+       "revenue": 1151.1,
+       "operatingProfit": 53.5,
+       "operatingMargin": 4.7,
+       "netIncome": 34.8,
+       "equityRatio": 33.7,
+       "operatingCF": 67.3
+      },
+      {
+       "period": "2026年2月期",
+       "revenue": 1254.5,
+       "operatingProfit": 67.2,
+       "operatingMargin": 5.4,
+       "netIncome": 37.1,
+       "equityRatio": 36.7,
+       "operatingCF": 152.3
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）、operatingMarginは営業利益÷revenueで算出。netIncomeは親会社株主に帰属する当期純利益。revenueは売上高（収益認識に関する会計基準等適用後）。経常利益は38.6億円→51.5億円→66.1億円。決算期は2月期で、3月期の百貨店各社とは対象期間が1か月ずれる。3期目の数値は決算短信・有価証券報告書、1〜2期目は決算短信・有価証券報告書ベースの集計（LIMO＆ファイナンス、EDINET有価証券報告書ベース）を用いた部分があるため、一次資料との突合が望ましい。"
     }
    ]
   },

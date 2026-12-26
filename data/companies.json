@@ -5169,27 +5169,68 @@
     {
      "id": "165-u2",
      "name": "大塚ホールディングス",
-     "code": "",
+     "code": "4578",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "医薬・ニュートラシューティカルズ。 売上収益2兆4,689億円（2025年12月期）。",
+     "status": "analyzed",
+     "accounting": "IFRS",
+     "fiscalYearEnd": "12月期",
+     "latestPeriod": "2025年12月期",
+     "overview": "医薬品製造業の大手持株会社。医療関連事業（医薬品）を中核に、ニュートラシューティカルズ関連事業等を展開する。決算期は12月期で会計基準はIFRS。",
      "metrics": {
-      "revenue": "売上収益2兆4,689億円（2025年12月期）"
+      "revenue": "24,688.9億円",
+      "operatingProfit": "4,793.8億円",
+      "operatingMargin": "19.4%",
+      "netIncome": "3,631.5億円",
+      "equityRatio": "72.3%",
+      "operatingCF": "4,035.8億円"
      },
      "peers": [],
-     "commentary": "上場。証券コード未確認のため空欄。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上収益は2兆186億円→2兆3,299億円→2兆4,689億円と3期連続で増え、営業利益は1,396億円（利益率6.9%）→3,236億円→4,794億円（19.4%）と大きく拡大した。純利益は3,632億円、自己資本比率は72.3%、営業CFは4,036億円だった。理由として、医療関連事業が牽引したことに加え、減損損失の縮小と株式売却益が営業利益を押し上げたと整理できる。背景には、新薬・既存薬の販売動向と研究開発・減損の振れが医薬品企業の期間損益を左右する構造がある。次に見る点はコア製品の売上推移と一過性損益を除いた利益水準で、分からないことは売却益・減損の今後の発生有無である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "医療関連事業のコア製品の売上推移、減損・株式売却益等の一過性損益を除いた営業利益の水準、自己資本比率の推移。",
      "sources": [
       {
        "title": "製薬会社 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://yakuzaishi-kyokasho.com/seiyaku-uriage-ranking/"
+      },
+      {
+       "title": "大塚ホールディングス 2025年12月期 決算短信〔IFRS〕（連結）（TDnet開示の写し）",
+       "date": "2026-02-13",
+       "url": "https://monex-open-disclose.ifis.co.jp/c80/140120260212558627.pdf"
       }
      ],
-     "rank": 2
+     "rank": 2,
+     "history": [
+      {
+       "period": "2023年12月期",
+       "revenue": 20185.7,
+       "operatingProfit": 1396.1,
+       "operatingMargin": 6.9,
+       "netIncome": 1216.2,
+       "equityRatio": 71.2,
+       "operatingCF": 2832.3
+      },
+      {
+       "period": "2024年12月期",
+       "revenue": 23298.6,
+       "operatingProfit": 3235.6,
+       "operatingMargin": 13.9,
+       "netIncome": 3431.2,
+       "equityRatio": 73.1,
+       "operatingCF": 3546.4
+      },
+      {
+       "period": "2025年12月期",
+       "revenue": 24688.9,
+       "operatingProfit": 4793.8,
+       "operatingMargin": 19.4,
+       "netIncome": 3631.5,
+       "equityRatio": 72.3,
+       "operatingCF": 4035.8
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社の所有者に帰属する当期利益、equityRatioは親会社所有者帰属持分比率。証券コード4578は決算短信表紙で確認した（既存登録では空欄、idは165-u2のまま）。"
     },
     {
      "id": "165-4503",
@@ -13198,25 +13239,66 @@
      "name": "楽天グループ",
      "code": "4755",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "EC・金融・モバイル。 売上高2兆4,966億円（2025年12月期）。",
+     "status": "analyzed",
+     "accounting": "IFRS",
+     "fiscalYearEnd": "12月期",
+     "latestPeriod": "2025年12月期",
+     "overview": "インターネットサービス、フィンテック（金融）、モバイル事業を展開するグループ。決算期は12月期で会計基準はIFRS。金融事業を含むため財務指標は一般事業会社と単純比較できない。",
      "metrics": {
-      "revenue": "売上高2兆4,966億円（2025年12月期）"
+      "revenue": "24,965.8億円",
+      "operatingProfit": "143.8億円",
+      "operatingMargin": "0.6%",
+      "netIncome": "-1,778.9億円",
+      "equityRatio": "3.4%",
+      "operatingCF": "4,240.9億円"
      },
      "peers": [],
-     "commentary": "上場。モバイル単体の順位ではない。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上収益は2兆713億円→2兆2,792億円→2兆4,966億円と増えたが、営業利益は-2,129億円→530億円→144億円（利益率0.6%）と縮小し、純損失は-1,779億円と赤字が続いた。自己資本比率（親会社帰属）は3.4%と低く、営業CFは4,241億円だった。全セグメントが増収しモバイル事業のEBITDAが黒字化した一方、前期の再測定益の反動で営業利益が減ったと整理できる。背景には、モバイルへの先行投資と金融事業の拡大が財務構造を左右する構図がある。次に見る点はモバイルの損益改善と財務基盤で、分からないことは営業CFの金融資産増減を除いた実力水準である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "モバイル事業の損益・EBITDAの推移、再測定益等を除いた営業利益、親会社帰属の自己資本比率と有利子負債の動向。",
      "sources": [
       {
        "title": "通信大手 売上高比較（集計）",
        "date": "2026-12-21",
        "url": "https://www.theport.jp/portcareer/article/257173/"
+      },
+      {
+       "title": "楽天グループ 2025年12月期 決算短信〔IFRS〕（連結）（TDnet開示の写し）",
+       "date": "2026-02-12",
+       "url": "https://kabuyoho-sls-disclose.ifis.co.jp/6e7/140120260210553912.pdf"
       }
      ],
-     "rank": 4
+     "rank": 4,
+     "history": [
+      {
+       "period": "2023年12月期",
+       "revenue": 20713.2,
+       "operatingProfit": -2128.6,
+       "operatingMargin": -10.3,
+       "netIncome": -3394.7,
+       "equityRatio": 3.7,
+       "operatingCF": 7241.9
+      },
+      {
+       "period": "2024年12月期",
+       "revenue": 22792.3,
+       "operatingProfit": 529.8,
+       "operatingMargin": 2.3,
+       "netIncome": -1624.4,
+       "equityRatio": 3.5,
+       "operatingCF": 11908.8
+      },
+      {
+       "period": "2025年12月期",
+       "revenue": 24965.8,
+       "operatingProfit": 143.8,
+       "operatingMargin": 0.6,
+       "netIncome": -1778.9,
+       "equityRatio": 3.4,
+       "operatingCF": 4240.9
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社の所有者に帰属する当期利益、equityRatioは親会社所有者帰属持分比率。equityRatioは親会社所有者帰属持分比率（3.7%→3.5%→3.4%）を採用した。連結資本合計÷資産合計では4.8%→4.7%→4.7%となり定義が異なる。営業CFには金融事業の金融資産・負債の増減が含まれるため、一般事業会社や期間同士で単純比較できない。"
     },
     {
      "id": "372-u5",
@@ -13569,75 +13651,198 @@
      "name": "野村総合研究所",
      "code": "4307",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "コンサルティング・ITソリューション。 売上高8,147億円。",
+     "status": "analyzed",
+     "accounting": "IFRS",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "ITコンサルティング、システム開発・運用を手がけるソフトウェア業の大手。金融・産業分野向けITソリューションを中心に、海外事業も展開する。会計基準はIFRS。",
      "metrics": {
-      "revenue": "売上高8,147億円"
+      "revenue": "8,147.1億円",
+      "operatingProfit": "582.7億円",
+      "operatingMargin": "7.2%",
+      "netIncome": "152.6億円",
+      "equityRatio": "45.2%",
+      "operatingCF": "1,476.4億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上収益は7,366億円→7,648億円→8,147億円と増えたが、営業利益は1,204億円（利益率16.3%）→1,349億円→583億円（7.2%）と急減し、純利益は153億円まで減った。自己資本比率は45.2%、営業CFは1,476億円と増えた。理由は、国内事業が増益だった一方、豪州・北米事業でれん等の減損損失を計上したことであり、非現金費用のため営業CFは悪化しなかった。背景には、企業のDX投資需要が国内を支える一方、海外買収のれんの評価が期間損益を振らす構造がある。次に見る点は海外事業の回復と追加減損の有無で、分からないことは減損の前提となった将来計画の妥当性である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "豪州・北米事業の売上・利益の回復状況、追加の減損損失の有無、国内事業の受注と営業利益率の推移。",
      "sources": [
       {
        "title": "IT・SIer大手 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://tech-go.jp/it-engineer/major-company"
+      },
+      {
+       "title": "野村総合研究所 2026年3月期 決算短信〔IFRS〕（連結）（JPX）",
+       "date": "2026-04-24",
+       "url": "https://www2.jpx.co.jp/disc/43070/081220260423509100_tse-acedifsm-43070-20260424343070-ixbrl.htm"
       }
      ],
-     "rank": 2
+     "rank": 2,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 7365.6,
+       "operatingProfit": 1204.1,
+       "operatingMargin": 16.3,
+       "netIncome": 796.4,
+       "equityRatio": 43.3,
+       "operatingCF": 1422.8
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 7648.1,
+       "operatingProfit": 1349.1,
+       "operatingMargin": 17.6,
+       "netIncome": 937.6,
+       "equityRatio": 46.7,
+       "operatingCF": 1302.0
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 8147.1,
+       "operatingProfit": 582.7,
+       "operatingMargin": 7.2,
+       "netIncome": 152.6,
+       "equityRatio": 45.2,
+       "operatingCF": 1476.4
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の億円表示を用い、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社の所有者に帰属する当期利益、equityRatioは親会社所有者帰属持分比率。出典の億円表示をそのまま用いた（百万円換算ではない）。"
     },
     {
      "id": "391-3626",
      "name": "TIS",
      "code": "3626",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "SIer大手。 売上高5,965億円。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "ITサービス大手。金融・産業・公共分野向けのシステム開発・運用やITコンサルティング等を展開する。",
      "metrics": {
-      "revenue": "売上高5,965億円"
+      "revenue": "5,964.8億円",
+      "operatingProfit": "762.3億円",
+      "operatingMargin": "12.8%",
+      "netIncome": "466.2億円",
+      "equityRatio": "58.9%",
+      "operatingCF": "814.5億円"
      },
      "peers": [],
-     "commentary": "上場。合併・商号変更の有無は要確認。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は5,490億円→5,717億円→5,965億円、営業利益は646億円（利益率11.8%）→690億円→762億円（12.8%）と増収増益で利益率も改善したが、純利益は466億円と減った。自己資本比率は58.9%、営業CFは814億円だった。理由は、DX需要を背景に本業が伸びた一方、訴訟和解引当や減損等の特別損失が純利益を押し下げたことである。背景には、企業のIT投資が堅調な一方、人材確保と案件採算の管理が利益率を左右する構造がある。次に見る点は特別損失の反動と営業利益率の持続性で、分からないことは訴訟関連費用の追加発生の有無である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "特別損失（訴訟和解引当・減損）の反動後の純利益水準、営業利益率の推移、受注残高の動向。",
      "sources": [
       {
        "title": "IT・SIer大手 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://tech-go.jp/it-engineer/major-company"
+      },
+      {
+       "title": "TIS 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+       "date": "2026-05-08",
+       "url": "https://www2.jpx.co.jp/disc/36260/081220260508519053_tse-acedjpsm-36260-20260508336260-ixbrl.htm"
       }
      ],
-     "rank": 3
+     "rank": 3,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 5490.0,
+       "operatingProfit": 645.7,
+       "operatingMargin": 11.8,
+       "netIncome": 488.7,
+       "equityRatio": 59.5,
+       "operatingCF": 625.8
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 5716.9,
+       "operatingProfit": 690.5,
+       "operatingMargin": 12.1,
+       "netIncome": 500.1,
+       "equityRatio": 61.5,
+       "operatingCF": 637.5
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 5964.8,
+       "operatingProfit": 762.3,
+       "operatingMargin": 12.8,
+       "netIncome": 466.2,
+       "equityRatio": 58.9,
+       "operatingCF": 814.5
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。"
     },
     {
      "id": "391-8056",
      "name": "BIPROGY",
      "code": "8056",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "SIer。日本ユニシスから改称。 売上高4,337億円。",
+     "status": "analyzed",
+     "accounting": "IFRS",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "ITサービス企業。システム開発・運用、アウトソーシング等を展開し、M&Aによる事業拡大も進める。会計基準はIFRS。",
      "metrics": {
-      "revenue": "売上高4,337億円"
+      "revenue": "4,336.9億円",
+      "operatingProfit": "426.0億円",
+      "operatingMargin": "9.8%",
+      "netIncome": "312.1億円",
+      "equityRatio": "47.0%",
+      "operatingCF": "575.7億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上収益は3,701億円→4,040億円→4,337億円、営業利益は333億円（利益率9.0%）→391億円→426億円（9.8%）と3期連続で増収増益となり、純利益は312億円だった。一方で自己資本比率は53.0%→51.1%→47.0%と低下し、営業CFは576億円だった。理由として、本業の伸びに加えM&Aが売上を押し上げた一方、買収に伴う借入等が財務比率を下げたと整理できる。背景には、IT需要の拡大と業界再編が進む中で、買収による成長と財務負担のバランスが問われる構造がある。次に見る点は買収先の利益寄与と借入返済で、分からないことは買収効果の単独の金額である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "M&Aによる売上・利益寄与の推移、借入金と自己資本比率の動向、営業利益率の持続性。",
      "sources": [
       {
        "title": "IT・SIer大手 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://tech-go.jp/it-engineer/major-company"
+      },
+      {
+       "title": "BIPROGY 2026年3月期 決算短信〔IFRS〕（連結）（公式）",
+       "date": "2026-04-30",
+       "url": "https://www.biprogy.com/pdf/news/nr_260430_3.pdf"
       }
      ],
-     "rank": 4
+     "rank": 4,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 3701.4,
+       "operatingProfit": 332.9,
+       "operatingMargin": 9.0,
+       "netIncome": 252.5,
+       "equityRatio": 53.0,
+       "operatingCF": 416.9
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 4040.1,
+       "operatingProfit": 390.7,
+       "operatingMargin": 9.7,
+       "netIncome": 269.7,
+       "equityRatio": 51.1,
+       "operatingCF": 449.2
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 4336.9,
+       "operatingProfit": 426.0,
+       "operatingMargin": 9.8,
+       "netIncome": 312.1,
+       "equityRatio": 47.0,
+       "operatingCF": 575.7
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社の所有者に帰属する当期利益、equityRatioは親会社所有者帰属持分比率。"
     },
     {
      "id": "391-u5",
@@ -14808,75 +15013,198 @@
      "name": "NIPPON EXPRESSホールディングス",
      "code": "9147",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "総合物流最大手。日本通運を中核。 売上高2兆5,748億円（2025年12月期）。",
+     "status": "analyzed",
+     "accounting": "IFRS",
+     "fiscalYearEnd": "12月期",
+     "latestPeriod": "2025年12月期",
+     "overview": "貨物運送業の大手持株会社。国内・国際物流（フォワーディング、ロジスティクス等）を展開する。決算期は12月期で会計基準はIFRS。",
      "metrics": {
-      "revenue": "売上高2兆5,748億円（2025年12月期）"
+      "revenue": "25,748.3億円",
+      "operatingProfit": "514.8億円",
+      "operatingMargin": "2.0%",
+      "netIncome": "26.9億円",
+      "equityRatio": "34.3%",
+      "operatingCF": "2,086.6億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上収益は2兆2,390億円→2兆5,776億円→2兆5,748億円と微減、営業利益は602億円（利益率2.7%）→491億円→515億円（2.0%）と微増だったが、純利益は371億円→317億円→27億円と急減した。自己資本比率は34.3%、営業CFは2,087億円だった。営業利益が持ち直す中で純利益だけが大きく減っており、営業外・税金等の要因が大きいとみられるが、その公式な定性理由は未読のため断定しない。背景には、国際貨物量や運賃市況、為替が物流大手の損益を左右する環境がある。次に見る点は純利益急減の内訳の公式説明で、分からないことはその要因が一過性かどうかである。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "純利益急減の内訳（営業外損益・税金等）の公式説明、国際貨物の取扱量と運賃市況、自己資本比率の推移。",
      "sources": [
       {
        "title": "物流大手 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://stockcrew.co.jp/insights/logistics-company-ranking"
+      },
+      {
+       "title": "NIPPON EXPRESSホールディングス 2025年12月期 決算短信〔IFRS〕（連結）（JPX）",
+       "date": "2026-02-13",
+       "url": "https://www2.jpx.co.jp/disc/91470/081220260213560421_tse-acedifsm-91470-20260213391470-ixbrl.htm"
       }
      ],
-     "rank": 1
+     "rank": 1,
+     "history": [
+      {
+       "period": "2023年12月期",
+       "revenue": 22390.2,
+       "operatingProfit": 601.0,
+       "operatingMargin": 2.7,
+       "netIncome": 370.5,
+       "equityRatio": 37.9,
+       "operatingCF": 1857.1
+      },
+      {
+       "period": "2024年12月期",
+       "revenue": 25776.4,
+       "operatingProfit": 490.8,
+       "operatingMargin": 1.9,
+       "netIncome": 317.3,
+       "equityRatio": 37.2,
+       "operatingCF": 2278.7
+      },
+      {
+       "period": "2025年12月期",
+       "revenue": 25748.3,
+       "operatingProfit": 514.8,
+       "operatingMargin": 2.0,
+       "netIncome": 26.9,
+       "equityRatio": 34.3,
+       "operatingCF": 2086.6
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社の所有者に帰属する当期利益、equityRatioは親会社所有者帰属持分比率。純利益急減の公式定性理由は未読のため、commentaryでは理由を断定せず「分からないこと」に分離した。"
     },
     {
      "id": "441-9064",
      "name": "ヤマトホールディングス",
      "code": "9064",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "宅配便最大手。 売上高1兆8,657億円（2026年3月期）。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "宅配便「宅急便」を中核とする貨物運送業の大手持株会社。エクスプレス事業のほか、ロジスティクス等の事業を展開する。",
      "metrics": {
-      "revenue": "売上高1兆8,657億円（2026年3月期）"
+      "revenue": "18,656.8億円",
+      "operatingProfit": "283.0億円",
+      "operatingMargin": "1.5%",
+      "netIncome": "136.6億円",
+      "equityRatio": "44.6%",
+      "operatingCF": "722.2億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "営業収益は1兆7,586億円→1兆7,627億円→1兆8,657億円、営業利益は401億円（利益率2.3%）→142億円→283億円（1.5%）と前期比で倍増したが、純利益は137億円と減った。自己資本比率は44.6%、営業CFは722億円だった。理由は、価格適正化と取扱数量の増加が営業利益を押し上げた一方、前期の特別利益の反動が純利益を押し下げたことである。背景には、人手不足による人件費上昇とエネルギー価格の高止まりが宅配事業のコストを圧迫する構造がある。次に見る点は数量と単価の推移とコスト吸収で、分からないことは価格改定の浸透度合いである。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "宅配便の取扱数量と単価（価格適正化）の推移、人件費等のコスト動向、特別損益を除いた純利益の水準。",
      "sources": [
       {
        "title": "物流大手 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://stockcrew.co.jp/insights/logistics-company-ranking"
+      },
+      {
+       "title": "ヤマトホールディングス 2026年3月期 決算短信〔日本基準〕（連結）（TDnet開示の写し）",
+       "date": "2026-04-30",
+       "url": "https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20260324587867/010120260324587867.pdf"
       }
      ],
-     "rank": 2
+     "rank": 2,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 17586.3,
+       "operatingProfit": 400.6,
+       "operatingMargin": 2.3,
+       "netIncome": 376.3,
+       "equityRatio": 49.6,
+       "operatingCF": 643.3
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 17627.0,
+       "operatingProfit": 142.1,
+       "operatingMargin": 0.8,
+       "netIncome": 379.4,
+       "equityRatio": 46.5,
+       "operatingCF": 477.3
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 18656.8,
+       "operatingProfit": 283.0,
+       "operatingMargin": 1.5,
+       "netIncome": 136.6,
+       "equityRatio": 44.6,
+       "operatingCF": 722.2
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。2024年3月期の自己資本比率49.6%は遡及比較値であり、当時の決算短信では51.6%と表示されていた。連続性のため49.6%を採用した。revenueは営業収益。"
     },
     {
      "id": "441-9143",
      "name": "SGホールディングス",
      "code": "9143",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "佐川急便を中核とする物流グループ。 売上高1兆6,448億円。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "佐川急便を中核とする貨物運送業の持株会社。デリバリー事業のほか、ロジスティクス、グローバル物流等の事業を展開する。",
      "metrics": {
-      "revenue": "売上高1兆6,448億円"
+      "revenue": "16,447.6億円",
+      "operatingProfit": "902.5億円",
+      "operatingMargin": "5.5%",
+      "netIncome": "590.7億円",
+      "equityRatio": "44.4%",
+      "operatingCF": "1,248.2億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "営業収益は1兆3,169億円→1兆4,792億円→1兆6,448億円と増えたが、営業利益は892億円（利益率6.8%）→878億円→902億円（5.5%）とほぼ横ばいで、純利益は591億円だった。自己資本比率は64.4%→55.8%→44.4%と大きく低下し、営業CFは1,248億円だった。理由は、連結範囲の拡大が増収に寄与した一方、グローバル物流の利益が急減して全体を相殺したこと、自己株式取得等が比率を下げたことである。背景には、国内宅配の価格・数量と国際物流市況の両方が損益を左右する構造がある。次に見る点はグローバル物流の回復で、分からないことは連結範囲変更を除いた実質成長率である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "グローバル物流事業の利益回復、連結範囲の変更を除いた増収率、自己資本比率と自己株式取得の動向。",
      "sources": [
       {
        "title": "物流大手 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://stockcrew.co.jp/insights/logistics-company-ranking"
+      },
+      {
+       "title": "SGホールディングス 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+       "date": "2026-05-08",
+       "url": "https://www2.jpx.co.jp/disc/91430/081220260508520546_tse-acedjpsm-91430-20260508391430-ixbrl.htm"
       }
      ],
-     "rank": 3
+     "rank": 3,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 13169.4,
+       "operatingProfit": 892.0,
+       "operatingMargin": 6.8,
+       "netIncome": 582.8,
+       "equityRatio": 64.4,
+       "operatingCF": 776.3
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 14792.4,
+       "operatingProfit": 878.5,
+       "operatingMargin": 5.9,
+       "netIncome": 581.2,
+       "equityRatio": 55.8,
+       "operatingCF": 1186.0
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 16447.6,
+       "operatingProfit": 902.5,
+       "operatingMargin": 5.5,
+       "netIncome": 590.7,
+       "equityRatio": 44.4,
+       "operatingCF": 1248.2
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。連結範囲の拡大と自己株式取得等により、売上高・自己資本比率の期間比較は単純比較できない点に注意。revenueは営業収益。"
     },
     {
      "id": "441-u4",
@@ -15394,50 +15722,132 @@
      "name": "NSユナイテッド海運",
      "code": "9110",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "鉄鋼原料等の不定期船。 売上高2,298億円。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "外航海運業。鉄鋼原料等のドライバルク輸送を中心に、内航海運等の事業も展開する。",
      "metrics": {
-      "revenue": "売上高2,298億円"
+      "revenue": "2,297.8億円",
+      "operatingProfit": "205.3億円",
+      "operatingMargin": "8.9%",
+      "netIncome": "241.0億円",
+      "equityRatio": "63.2%",
+      "operatingCF": "354.2億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は2,331億円→2,474億円→2,298億円と減ったが、営業利益は216億円（利益率9.3%）→202億円→205億円（8.9%）とほぼ横ばい、純利益は241億円と増えた。自己資本比率は63.2%まで上がり、営業CFは354億円だった。理由は、円高が減収要因となった一方、海運市況が堅調だったことと船舶売却益が純利益を押し上げたことである。背景には、世界景気と資源需要に連動するバルク市況、為替、燃料価格が外航海運の損益を大きく左右する構造がある。次に見る点は市況の持続性と売却益の反動で、分からないことは市況の先行きである。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "ドライバルク市況と為替の推移、船舶売却益の反動後の純利益水準、自己資本比率の推移。",
      "sources": [
       {
        "title": "海運 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://www.buffett-code.com/industries/168"
+      },
+      {
+       "title": "NSユナイテッド海運 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+       "date": "2026-04-30",
+       "url": "https://www2.jpx.co.jp/disc/91100/081220260430514697_tse-acedjpsm-91100-20260430391100-ixbrl.htm"
       }
      ],
-     "rank": 4
+     "rank": 4,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 2331.0,
+       "operatingProfit": 216.0,
+       "operatingMargin": 9.3,
+       "netIncome": 179.9,
+       "equityRatio": 52.2,
+       "operatingCF": 310.2
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 2474.1,
+       "operatingProfit": 202.2,
+       "operatingMargin": 8.2,
+       "netIncome": 186.2,
+       "equityRatio": 56.5,
+       "operatingCF": 348.5
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 2297.8,
+       "operatingProfit": 205.3,
+       "operatingMargin": 8.9,
+       "netIncome": 241.0,
+       "equityRatio": 63.2,
+       "operatingCF": 354.2
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。"
     },
     {
      "id": "451-9119",
      "name": "飯野海運",
      "code": "9119",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "タンカー・ケミカル船等。 売上高1,273億円。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "外航海運業。タンカー（原油・ケミカル等）輸送を中心に、不動産賃貸等の事業も展開する。",
      "metrics": {
-      "revenue": "売上高1,273億円"
+      "revenue": "1,273.0億円",
+      "operatingProfit": "134.4億円",
+      "operatingMargin": "10.6%",
+      "netIncome": "153.9億円",
+      "equityRatio": "45.6%",
+      "operatingCF": "298.6億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は1,380億円→1,419億円→1,273億円、営業利益は191億円（利益率13.8%）→171億円→134億円（10.6%）と減収減益となり、純利益は154億円だった。自己資本比率は45.6%、営業CFは299億円だった。理由は、タンカー市況の軟化と円高が海運事業を押し下げた一方、不動産事業は増益で下支えしたことである。背景には、エネルギー輸送需要と船腹需給で決まるタンカー市況、為替、燃料油価格が損益を左右し、不動産収益が安定化に寄与する構造がある。次に見る点は市況・為替・燃料油の動向で、分からないことは市況軟化の期間である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "タンカー市況と為替・燃料油価格の推移、不動産事業の利益動向、営業CFと設備投資のバランス。",
      "sources": [
       {
        "title": "海運 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://www.buffett-code.com/industries/168"
+      },
+      {
+       "title": "飯野海運 2026年3月期 決算短信〔日本基準〕（連結）（TDnet開示の写し）",
+       "date": "2026-05-08",
+       "url": "https://monex-open-disclose.ifis.co.jp/40e/140120260507518527.pdf"
       }
      ],
-     "rank": 5
+     "rank": 5,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 1379.5,
+       "operatingProfit": 190.6,
+       "operatingMargin": 13.8,
+       "netIncome": 197.5,
+       "equityRatio": 45.0,
+       "operatingCF": 294.5
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 1418.7,
+       "operatingProfit": 171.0,
+       "operatingMargin": 12.1,
+       "netIncome": 183.7,
+       "equityRatio": 47.5,
+       "operatingCF": 307.3
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 1273.0,
+       "operatingProfit": 134.4,
+       "operatingMargin": 10.6,
+       "netIncome": 153.9,
+       "equityRatio": 45.6,
+       "operatingCF": 298.6
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-26確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。"
     }
    ]
   },

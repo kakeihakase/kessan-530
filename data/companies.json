@@ -18543,125 +18543,365 @@
      "name": "メディパルホールディングス",
      "code": "7459",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "医薬品卸最大手グループ。 連結売上高3兆8,174億円。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "医療用医薬品卸売を中核に、化粧品・日用品・一般用医薬品卸売（PALTAC等）と動物用医薬品・食品加工原材料卸売等を展開する卸売グループである。",
      "metrics": {
-      "revenue": "連結売上高3兆8,174億円"
+      "revenue": "38,173.5億円",
+      "operatingProfit": "531.8億円",
+      "operatingMargin": "1.4%",
+      "netIncome": "425.3億円",
+      "equityRatio": "33.9%",
+      "operatingCF": "465.5億円"
      },
      "peers": [],
-     "commentary": "上場。PALTAC完全子会社化で連結範囲が拡大。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は3兆5,587億円→3兆6,713億円→3兆8,174億円と増えたが、営業利益は473億円（利益率1.3%）→556億円→532億円（1.4%）と最新期は減益で、純利益は425億円、自己資本比率は33.9%、営業CFは466億円だった。理由は、医療用医薬品等卸売と化粧品・日用品等卸売のいずれも増収の一方でセグメント利益が前年を下回ったことである。背景には、薬価改定や仕入価格・物流コストが薄利の卸売の利益率を左右する構造がある。なおPALTACは従前から52.4%保有の連結子会社であり、2026年5〜7月のTOBと同年8月の完全子会社化は連結範囲の拡大ではなく非支配持分の解消であるため、2026年3月期までの3期は同じ連結範囲で比較できる。次に見る点は完全子会社化後の非支配持分消失が純利益に与える影響と各事業の利益率で、分からないことは物流・データ統合の相乗効果の大きさである。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "医療用医薬品等卸売と化粧品・日用品等卸売の売上・利益率、PALTAC完全子会社化後の純利益と自己資本比率、営業CFの推移。",
      "sources": [
       {
        "title": "医薬品卸 売上高・セグメント比較（集計）",
        "date": "2026-12-21",
        "url": "https://zukan365.com/pharmaceutical-wholesale/"
+      },
+      {
+       "title": "メディパルホールディングス 2026年3月期 決算短信〔日本基準〕（連結）",
+       "date": "2026-05-14",
+       "url": "https://www2.jpx.co.jp/disc/74590/081220260514532761_tse-acedjpsm-74590-20260514374590-ixbrl.htm"
+      },
+      {
+       "title": "メディパルホールディングス（7459）の業績・財務（有価証券報告書に基づく集計）",
+       "date": "2026-12-28",
+       "url": "https://finance.limo.media/stocks/7459/financials"
+      },
+      {
+       "title": "メディパルホールディングス、上場子会社のPALTACをTOBで完全子会社化（M&A Online）",
+       "date": "2026-05-11",
+       "url": "https://maonline.jp:443/articles/pdf/20260511i.pdf"
       }
      ],
-     "rank": 1
+     "rank": 1,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 35587.3,
+       "operatingProfit": 473.3,
+       "operatingMargin": 1.3,
+       "netIncome": 414.7,
+       "equityRatio": 33.4,
+       "operatingCF": 618.4
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 36713.3,
+       "operatingProfit": 556.1,
+       "operatingMargin": 1.5,
+       "netIncome": 402.8,
+       "equityRatio": 33.9,
+       "operatingCF": 605.6
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 38173.5,
+       "operatingProfit": 531.8,
+       "operatingMargin": 1.4,
+       "netIncome": 425.3,
+       "equityRatio": 33.9,
+       "operatingCF": 465.5
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-28確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。PALTACは従前から連結子会社（52.4%保有）であり、2026年のTOB・完全子会社化は連結範囲の拡大ではないため3期は比較可能。"
     },
     {
      "id": "552-2784",
      "name": "アルフレッサホールディングス",
      "code": "2784",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "医薬品卸大手。卸売セグメント売上は最大。 連結売上高3兆1,041億円。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "医療用医薬品等卸売事業を中核に、医薬品等の製造・調剤薬局等も手がける卸売グループである。",
      "metrics": {
-      "revenue": "連結売上高3兆1,041億円"
+      "revenue": "31,040.6億円",
+      "operatingProfit": "361.6億円",
+      "operatingMargin": "1.2%",
+      "netIncome": "417.5億円",
+      "equityRatio": "33.7%",
+      "operatingCF": "385.7億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は2兆8,585億円→2兆9,611億円→3兆1,041億円と増えたが、営業利益は385億円（利益率1.3%）→381億円→362億円（1.2%）と2期連続で減り、純利益は政策保有株式の売却益等で417億円、自己資本比率は33.7%、営業CFは386億円だった。理由は、人件費・物流費の増加や再生医療関連事業への先行投資が増収の効果を上回ったことである。背景には、薬価改定下で仕入価格と流通コストの交渉が利益率を決める医薬品卸売の構造がある。次に見る点は営業利益率の底打ちと売却益を除いた純利益の水準で、分からないことは先行投資が利益に結びつく時期である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "医療用医薬品等卸売の利益率、人件費・物流費と先行投資の負担、営業CFと自己資本比率の推移。",
      "sources": [
       {
        "title": "医薬品卸 売上高・セグメント比較（集計）",
        "date": "2026-12-21",
        "url": "https://zukan365.com/pharmaceutical-wholesale/"
+      },
+      {
+       "title": "アルフレッサホールディングス 2026年3月期 決算短信〔日本基準〕（連結）",
+       "date": "2026-05-15",
+       "url": "https://www2.jpx.co.jp/disc/27840/081220260515536054_tse-acedjpsm-27840-20260515327840-ixbrl.htm"
+      },
+      {
+       "title": "アルフレッサホールディングス（2784）の業績・財務（有価証券報告書に基づく集計）",
+       "date": "2026-12-28",
+       "url": "https://finance.limo.media/stocks/2784/financials"
       }
      ],
-     "rank": 2
+     "rank": 2,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 28585.0,
+       "operatingProfit": 384.6,
+       "operatingMargin": 1.3,
+       "netIncome": 295.6,
+       "equityRatio": 33.1,
+       "operatingCF": 863.8
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 29610.5,
+       "operatingProfit": 380.8,
+       "operatingMargin": 1.3,
+       "netIncome": 273.9,
+       "equityRatio": 33.5,
+       "operatingCF": 56.4
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 31040.6,
+       "operatingProfit": 361.6,
+       "operatingMargin": 1.2,
+       "netIncome": 417.5,
+       "equityRatio": 33.7,
+       "operatingCF": 385.7
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-28確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。"
     },
     {
      "id": "552-9987",
      "name": "スズケン",
      "code": "9987",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "医薬品卸大手。 連結売上高2兆4,866億円。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "医薬品卸売事業を中核に、医薬品製造や保険薬局、介護等の関連事業を展開する卸売グループである。",
      "metrics": {
-      "revenue": "連結売上高2兆4,866億円"
+      "revenue": "24,866.5億円",
+      "operatingProfit": "363.7億円",
+      "operatingMargin": "1.5%",
+      "netIncome": "381.4億円",
+      "equityRatio": "36.0%",
+      "operatingCF": "335.7億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は2兆3,865億円→2兆4,000億円→2兆4,866億円と増えたが、営業利益は349億円（利益率1.5%）→371億円→364億円（1.5%）と最新期は小幅減益で、純利益は381億円、自己資本比率は36.0%、営業CFは前年のマイナス651億円から336億円へ転じた。理由は、医療用医薬品市場やスペシャリティ医薬品等の伸長で増収となった一方、仕入価格の上昇や外部委託費などインフレに起因する営業費の増加が利益を圧迫したことである。背景には、薬価改定と仕入価格、運転資本の増減が利益と営業CFを大きく振らせる卸売の構造がある。次に見る点は利益率と営業CFの安定で、分からないことは薬価改定の影響が仕入価格に及ぶ程度である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "医薬品卸売の売上と利益率、仕入価格・営業費の動向、営業CFと自己資本比率の推移。",
      "sources": [
       {
        "title": "医薬品卸 売上高・セグメント比較（集計）",
        "date": "2026-12-21",
        "url": "https://zukan365.com/pharmaceutical-wholesale/"
+      },
+      {
+       "title": "スズケン 2026年3月期 決算短信〔日本基準〕（連結）（英訳）",
+       "date": "2026-05-14",
+       "url": "https://post.tokyoipo.com/tdnet/20260514/202605141500/20260513528862/140120260513528862.pdf"
+      },
+      {
+       "title": "スズケン（9987）の業績・財務（有価証券報告書に基づく集計）",
+       "date": "2026-12-28",
+       "url": "https://finance.limo.media/stocks/9987/financials"
       }
      ],
-     "rank": 3
+     "rank": 3,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 23864.9,
+       "operatingProfit": 348.8,
+       "operatingMargin": 1.5,
+       "netIncome": 290.2,
+       "equityRatio": 33.9,
+       "operatingCF": 872.2
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 23999.5,
+       "operatingProfit": 371.2,
+       "operatingMargin": 1.5,
+       "netIncome": 345.0,
+       "equityRatio": 36.6,
+       "operatingCF": -650.8
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 24866.5,
+       "operatingProfit": 363.7,
+       "operatingMargin": 1.5,
+       "netIncome": 381.4,
+       "equityRatio": 36.0,
+       "operatingCF": 335.7
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-28確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。"
     },
     {
      "id": "552-8129",
      "name": "東邦ホールディングス",
      "code": "8129",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "医薬品卸と調剤薬局。 連結売上高1兆5,534億円。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "東邦薬品を中核とする医薬品卸売事業と、調剤薬局事業、医薬品製造販売事業を展開するグループである。",
      "metrics": {
-      "revenue": "連結売上高1兆5,534億円"
+      "revenue": "15,533.6億円",
+      "operatingProfit": "166.0億円",
+      "operatingMargin": "1.1%",
+      "netIncome": "173.3億円",
+      "equityRatio": "36.6%",
+      "operatingCF": "192.4億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は1兆4,767億円→1兆5,185億円→1兆5,534億円と増えたが、営業利益は193億円（利益率1.3%）→189億円→166億円（1.1%）と2期連続で減り、純利益は173億円、自己資本比率は36.6%、営業CFは前年のマイナス267億円から192億円へ転じた。理由は、医薬品卸売事業で仕入原価の上昇や新型コロナウイルス関連製品の減少が響き、調剤薬局事業の増益では補いきれなかったことである。背景には、薬価改定と仕入原価、流通コストに見合う価格交渉が利益率を左右する構造がある。次に見る点は医薬品卸売事業の利益率回復と営業CFの安定で、分からないことは価格交渉の進み具合である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "医薬品卸売事業の売上・利益率、調剤薬局事業の利益、営業CFと自己資本比率の推移。",
      "sources": [
       {
        "title": "医薬品卸 売上高・セグメント比較（集計）",
        "date": "2026-12-21",
        "url": "https://zukan365.com/pharmaceutical-wholesale/"
+      },
+      {
+       "title": "東邦ホールディングス 2026年3月期 決算短信〔日本基準〕（連結）",
+       "date": "2026-05-13",
+       "url": "https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20260512526235/010120260512526235.pdf"
+      },
+      {
+       "title": "東邦ホールディングス（8129）の業績・財務（有価証券報告書に基づく集計）",
+       "date": "2026-12-28",
+       "url": "https://finance.limo.media/stocks/8129/financials"
       }
      ],
-     "rank": 4
+     "rank": 4,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 14767.1,
+       "operatingProfit": 193.3,
+       "operatingMargin": 1.3,
+       "netIncome": 206.6,
+       "equityRatio": 32.2,
+       "operatingCF": 599.3
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 15185.0,
+       "operatingProfit": 189.4,
+       "operatingMargin": 1.2,
+       "netIncome": 198.4,
+       "equityRatio": 35.5,
+       "operatingCF": -266.8
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 15533.6,
+       "operatingProfit": 166.0,
+       "operatingMargin": 1.1,
+       "netIncome": 173.3,
+       "equityRatio": 36.6,
+       "operatingCF": 192.4
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-28確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。"
     },
     {
      "id": "552-u5",
      "name": "バイタルケーエスケー・ホールディングス",
-     "code": "",
+     "code": "3151",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "地域医薬品卸の持株会社。 連結売上高6,105億円。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "医薬品卸売事業を中核に、薬局事業、動物用医薬品卸売事業、製薬事業（未承認薬導入支援事業）、介護レンタルその他事業を展開するグループである。",
      "metrics": {
-      "revenue": "連結売上高6,105億円"
+      "equityRatio": "36.6%",
+      "netIncome": "73.6億円",
+      "operatingCF": "48.3億円",
+      "operatingMargin": "0.7%",
+      "operatingProfit": "40.3億円",
+      "revenue": "6,105.0億円"
      },
      "peers": [],
-     "commentary": "上場。証券コードは未確認のため空欄。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は5,875億円→6,004億円→6,105億円と増えたが、営業利益は56億円（利益率0.9%）→57億円（1.0%）→40億円（0.7%）と最新期は大きく減り、純利益は74億円、自己資本比率は36.6%、営業CFは前年のマイナス80億円から48億円へ転じた。理由は、医薬品卸売事業が増収ながら競争入札による売上減少や物価高騰を背景とした販売管理費の増大で減益となり、新規の製薬事業（未承認薬導入支援事業）で売上計上なく研究開発費等13億円のセグメント損失を計上したことであり、研究開発費控除前のコア営業利益は53億円だった。純利益がほぼ横ばいとなったのは、ケアネット株式売却に伴う運用益等を営業外収益に計上し、政策保有株式の売却等による投資有価証券売却益41億円を特別利益に計上したためである。背景には、薬価改定による薬剤費抑制と仕入価格・物流コスト、運転資本の増減が薄利の卸売の利益率と営業CFを左右する構造がある。次に見る点は医薬品卸売事業の利益率と製薬事業の研究開発費の負担、営業外・特別利益を除いた純利益の水準で、分からないことは未承認薬の承認取得や収益化の時期である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "医薬品卸売事業の売上・利益率、製薬事業の研究開発費と進捗、営業CFと自己資本比率の推移。",
      "sources": [
       {
        "title": "医薬品卸 売上高・セグメント比較（集計）",
        "date": "2026-12-21",
        "url": "https://zukan365.com/pharmaceutical-wholesale/"
+      },
+      {
+       "date": "2026-05-14",
+       "title": "バイタルケーエスケー・ホールディングス 2026年3月期 決算短信〔日本基準〕（連結）",
+       "url": "https://www2.jpx.co.jp/disc/31510/081220260513528728_tse-acedjpsm-31510-20260514331510-ixbrl.htm"
+      },
+      {
+       "date": "2026-05-14",
+       "title": "バイタルケーエスケー・ホールディングス 2026年3月期 決算短信〔日本基準〕（連結）全文",
+       "url": "https://monex-open-disclose.ifis.co.jp/91f/140120260513528728.pdf"
+      },
+      {
+       "date": "2026-12-28",
+       "title": "バイタルケーエスケー・ホールディングス（3151）の業績・財務（有価証券報告書に基づく集計）",
+       "url": "https://finance.limo.media/stocks/3151/financials"
       }
      ],
-     "rank": 5
+     "rank": 5,
+     "dataNote": "2026-12-28確認。証券コード3151は2026年3月期決算短信のコード番号欄で確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。2026年3月期のコア営業利益は5,307百万円（製薬事業の研究開発費控除前）で、営業利益とは別指標のためhistoryには営業利益を用いた。",
+     "history": [
+      {
+       "equityRatio": 33.0,
+       "netIncome": 58.4,
+       "operatingCF": 235.7,
+       "operatingMargin": 0.9,
+       "operatingProfit": 55.6,
+       "period": "2024年3月期",
+       "revenue": 5874.8
+      },
+      {
+       "equityRatio": 35.4,
+       "netIncome": 73.1,
+       "operatingCF": -80.2,
+       "operatingMargin": 1.0,
+       "operatingProfit": 57.1,
+       "period": "2025年3月期",
+       "revenue": 6003.7
+      },
+      {
+       "equityRatio": 36.6,
+       "netIncome": 73.6,
+       "operatingCF": 48.3,
+       "operatingMargin": 0.7,
+       "operatingProfit": 40.3,
+       "period": "2026年3月期",
+       "revenue": 6105.0
+      }
+     ],
+     "historyUnit": "億円"
     }
    ]
   },
@@ -20865,125 +21105,355 @@
      "name": "ネクステージ",
      "code": "3186",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "中古車販売大手。 売上高6,521億円（2025年11月期）。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "11月期",
+     "latestPeriod": "2025年11月期",
+     "overview": "中古車・新車販売を中心に、買取、車検・整備、保険等の自動車関連サービスを展開する小売グループである。",
      "metrics": {
-      "revenue": "売上高6,521億円（2025年11月期）"
+      "revenue": "6,520.7億円",
+      "operatingProfit": "196.0億円",
+      "operatingMargin": "3.0%",
+      "netIncome": "128.1億円",
+      "equityRatio": "34.9%",
+      "operatingCF": "91.9億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は4,635億円→5,528億円→6,521億円、営業利益は161億円（利益率3.5%）→129億円→196億円（3.0%）と最新期は大幅増益で、純利益は128億円、自己資本比率は34.9%、営業CFは92億円だった。理由は、売上総利益の増加が販売費及び一般管理費の増加を上回ったことである。背景には、中古車相場と在庫回転、店舗展開に伴う固定費が利益率と現金を左右する構造がある。2026年11月期は2026年11月30日に終了しているが、2026-12-28時点で通期決算は未発表のため、最新期は2025年11月期である。次に見る点は売上成長に対する利益率と営業CFで、分からないことは中古車相場の変動が在庫評価に与える影響である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "2026年11月期通期決算の売上・営業利益率、在庫と営業CF、自己資本比率の推移。",
      "sources": [
       {
        "title": "自動車販売 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://media.campiapp.com/gyoukai/jidosha-hanbai/"
+      },
+      {
+       "title": "ネクステージ 2025年11月期 決算短信〔日本基準〕（連結）",
+       "date": "2026-01-05",
+       "url": "https://www2.jpx.co.jp/disc/31860/140120251224525934.pdf"
+      },
+      {
+       "title": "ネクステージ（3186）の業績・財務（有価証券報告書に基づく集計）",
+       "date": "2026-12-28",
+       "url": "https://finance.limo.media/stocks/3186/financials"
       }
      ],
-     "rank": 1
+     "rank": 1,
+     "history": [
+      {
+       "period": "2023年11月期",
+       "revenue": 4634.6,
+       "operatingProfit": 160.8,
+       "operatingMargin": 3.5,
+       "netIncome": 115.6,
+       "equityRatio": 37.5,
+       "operatingCF": 336.9
+      },
+      {
+       "period": "2024年11月期",
+       "revenue": 5527.8,
+       "operatingProfit": 129.4,
+       "operatingMargin": 2.3,
+       "netIncome": 80.1,
+       "equityRatio": 32.7,
+       "operatingCF": 30.2
+      },
+      {
+       "period": "2025年11月期",
+       "revenue": 6520.7,
+       "operatingProfit": 196.0,
+       "operatingMargin": 3.0,
+       "netIncome": 128.1,
+       "equityRatio": 34.9,
+       "operatingCF": 91.9
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-28確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。2026年11月期は2026年11月30日終了だが2026-12-28時点で通期決算未発表のため最新期は2025年11月期。"
     },
     {
      "id": "591-7599",
      "name": "IDOM",
      "code": "7599",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "中古車販売（ガリバー）。 売上高5,628億円（2026年2月期）。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "2月期",
+     "latestPeriod": "2026年2月期",
+     "overview": "中古車買取・販売チェーン「ガリバー」を中心に、小売と卸売、割賦販売等を展開する小売グループである。",
      "metrics": {
-      "revenue": "売上高5,628億円（2026年2月期）"
+      "revenue": "5,627.7億円",
+      "operatingProfit": "202.1億円",
+      "operatingMargin": "3.6%",
+      "netIncome": "119.1億円",
+      "equityRatio": "33.4%",
+      "operatingCF": "110.6億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は4,199億円→4,967億円→5,628億円、営業利益は161億円（利益率3.8%）→199億円→202億円（3.6%）と増収・小幅増益で、純利益は119億円、自己資本比率は33.4%、営業CFは前年のマイナス200億円から111億円へ転じた。理由は、大型店の出店等で小売台数が増えて売上が伸びた一方、店舗増加に伴う販売費及び一般管理費も増えたことである。背景には、中古車相場と在庫積み増し、出店投資が利益率と営業CFを大きく振らせる構造がある。次に見る点は大型店の採算と営業CFの安定で、分からないことは中古車相場の下落局面での在庫評価への影響である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "小売・卸売台数と売上、店舗増加に伴う販管費、在庫と営業CF、自己資本比率の推移。",
      "sources": [
       {
        "title": "自動車販売 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://media.campiapp.com/gyoukai/jidosha-hanbai/"
+      },
+      {
+       "title": "IDOM 2026年2月期 決算短信〔日本基準〕（連結）",
+       "date": "2026-04-13",
+       "url": "https://www2.jpx.co.jp/disc/75990/081220260408500435_tse-acedjpsm-75990-20260413375990-ixbrl.htm"
+      },
+      {
+       "title": "IDOM（7599）の業績・財務（有価証券報告書に基づく集計）",
+       "date": "2026-12-28",
+       "url": "https://finance.limo.media/stocks/7599/financials"
       }
      ],
-     "rank": 2
+     "rank": 2,
+     "history": [
+      {
+       "period": "2024年2月期",
+       "revenue": 4198.5,
+       "operatingProfit": 161.2,
+       "operatingMargin": 3.8,
+       "netIncome": 114.4,
+       "equityRatio": 37.5,
+       "operatingCF": 96.5
+      },
+      {
+       "period": "2025年2月期",
+       "revenue": 4966.8,
+       "operatingProfit": 198.9,
+       "operatingMargin": 4.0,
+       "netIncome": 134.5,
+       "equityRatio": 36.1,
+       "operatingCF": -200.4
+      },
+      {
+       "period": "2026年2月期",
+       "revenue": 5627.7,
+       "operatingProfit": 202.1,
+       "operatingMargin": 3.6,
+       "netIncome": 119.1,
+       "equityRatio": 33.4,
+       "operatingCF": 110.6
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-28確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。"
     },
     {
      "id": "591-7593",
      "name": "VTホールディングス",
      "code": "7593",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "自動車ディーラー持株会社。 売上高3,887億円（2026年3月期）。",
+     "status": "analyzed",
+     "accounting": "IFRS",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "国内外の自動車ディーラー（新車・中古車販売、整備等）を中核に、住宅関連事業等も手がけるグループである。",
      "metrics": {
-      "revenue": "売上高3,887億円（2026年3月期）"
+      "revenue": "3,887.3億円",
+      "operatingProfit": "110.0億円",
+      "operatingMargin": "2.8%",
+      "netIncome": "49.0億円",
+      "equityRatio": "23.3%",
+      "operatingCF": "187.9億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上収益は3,116億円→3,516億円→3,887億円、営業利益は120億円（利益率3.9%）→109億円→110億円（2.8%）と増収・小幅増益で、親会社の所有者に帰属する当期利益は49億円、親会社所有者帰属持分比率は23.3%、営業CFは188億円だった。理由は、M&A等による売上拡大の一方で、減損やEV関連の費用化等が利益率を押し下げたことである。背景には、M&Aによる規模拡大と借入・のれんの増加が財務構成を左右する構造がある。次に見る点は既存店の利益率と持分比率の回復で、分からないことは買収先の収益貢献と減損リスクである。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "自動車販売関連事業の売上収益・利益率、M&A後の借入とのれん、持分比率と営業CFの推移。",
      "sources": [
       {
        "title": "自動車販売 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://media.campiapp.com/gyoukai/jidosha-hanbai/"
+      },
+      {
+       "title": "VTホールディングス 2026年3月期 決算短信〔IFRS〕（連結）",
+       "date": "2026-05-15",
+       "url": "https://www2.jpx.co.jp/disc/75930/081220260514535422_tse-acedifsm-75930-20260515375930-ixbrl.htm"
+      },
+      {
+       "title": "VTホールディングス（7593）の業績・財務（有価証券報告書に基づく集計）",
+       "date": "2026-12-28",
+       "url": "https://finance.limo.media/stocks/7593/financials"
       }
      ],
-     "rank": 3
+     "rank": 3,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 3116.0,
+       "operatingProfit": 120.1,
+       "operatingMargin": 3.9,
+       "netIncome": 67.0,
+       "equityRatio": 26.7,
+       "operatingCF": 120.6
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 3516.3,
+       "operatingProfit": 108.6,
+       "operatingMargin": 3.1,
+       "netIncome": 53.0,
+       "equityRatio": 25.6,
+       "operatingCF": 279.6
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 3887.3,
+       "operatingProfit": 110.0,
+       "operatingMargin": 2.8,
+       "netIncome": 49.0,
+       "equityRatio": 23.3,
+       "operatingCF": 187.9
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-28確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社の所有者に帰属する当期利益、equityRatioは親会社所有者帰属持分比率。"
     },
     {
      "id": "591-9832",
      "name": "オートバックスセブン",
      "code": "9832",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "自動車用品小売・車検等。 売上高2,801億円。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "カー用品販売・車検整備等のオートバックス事業を中核に、コンシューマ事業やホールセール事業等を展開するグループであり、新車・中古車販売を中心とする会社ではない。",
      "metrics": {
-      "revenue": "売上高2,801億円"
+      "revenue": "2,800.6億円",
+      "operatingProfit": "137.9億円",
+      "operatingMargin": "4.9%",
+      "netIncome": "83.5億円",
+      "equityRatio": "56.8%",
+      "operatingCF": "145.8億円"
      },
      "peers": [],
-     "commentary": "上場。新車・中古車販売中心ではない点に注意。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は2,299億円→2,495億円→2,801億円、営業利益は80億円（利益率3.5%）→121億円→138億円（4.9%）と増収増益が続き、純利益は84億円、自己資本比率は56.8%、営業CFは146億円だった。理由は、オートバックス事業の増収に加えコンシューマ事業の売上が大きく伸び、連結子会社の増加に伴う販管費の増加を売上総利益の増加が上回ったことである。背景には、カー用品需要と車検・整備等のサービス需要、子会社拡大に伴う固定費が利益を左右する構造がある。次に見る点はコンシューマ事業の持続性と利益率で、分からないことは拡大した事業の採算が安定する時期である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "オートバックス事業とコンシューマ事業の売上・利益、販管費、営業CFと自己資本比率の推移。",
      "sources": [
       {
        "title": "自動車販売 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://media.campiapp.com/gyoukai/jidosha-hanbai/"
+      },
+      {
+       "title": "オートバックスセブン 2026年3月期 決算短信〔日本基準〕（連結）",
+       "date": "2026-05-11",
+       "url": "https://www2.jpx.co.jp/disc/98320/081220260511522278_tse-acedjpsm-98320-20260511398320-ixbrl.htm"
+      },
+      {
+       "title": "オートバックスセブン（9832）の業績・財務（有価証券報告書に基づく集計）",
+       "date": "2026-12-28",
+       "url": "https://finance.limo.media/stocks/9832/financials"
       }
      ],
-     "rank": 4
+     "rank": 4,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 2298.6,
+       "operatingProfit": 80.1,
+       "operatingMargin": 3.5,
+       "netIncome": 63.5,
+       "equityRatio": 66.1,
+       "operatingCF": 144.3
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 2495.2,
+       "operatingProfit": 121.3,
+       "operatingMargin": 4.9,
+       "netIncome": 81.3,
+       "equityRatio": 57.8,
+       "operatingCF": 39.4
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 2800.6,
+       "operatingProfit": 137.9,
+       "operatingMargin": 4.9,
+       "netIncome": 83.5,
+       "equityRatio": 56.8,
+       "operatingCF": 145.8
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-28確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。"
     },
     {
      "id": "591-9856",
      "name": "ケーユーホールディングス",
      "code": "9856",
      "group": "",
-     "status": "registered",
-     "accounting": "—",
-     "fiscalYearEnd": "—",
-     "latestPeriod": "直近決算期（順位定義参照）",
-     "overview": "輸入車ディーラー等。 売上高1,691億円。",
+     "status": "analyzed",
+     "accounting": "日本基準",
+     "fiscalYearEnd": "3月期",
+     "latestPeriod": "2026年3月期",
+     "overview": "輸入車ディーラー事業と国産車販売事業を展開し、新車・中古車販売に加え修理等のサービスも手がけるグループである。",
      "metrics": {
-      "revenue": "売上高1,691億円"
+      "revenue": "1,690.9億円",
+      "operatingProfit": "83.8億円",
+      "operatingMargin": "5.0%",
+      "netIncome": "57.0億円",
+      "equityRatio": "72.3%",
+      "operatingCF": "50.7億円"
      },
      "peers": [],
-     "commentary": "上場。 順位は分野の定義に基づく規模順であり、市場シェアそのものではない。利益率・財務指標は決算短信・有価証券報告書等で次回確認する。",
-     "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
+     "commentary": "売上高は1,546億円→1,600億円→1,691億円と増えたが、営業利益は91億円（利益率5.9%）→92億円→84億円（5.0%）と最新期は減益で、純利益は57億円、自己資本比率は72.3%、営業CFは51億円だった。理由は、商品売上高と修理売上高が増えた一方で、国産車販売事業と輸入車ディーラー事業のいずれもセグメント営業利益が前年を下回ったことである。背景には、新車供給と輸入車需要、修理等のストック収益が利益率を左右する構造がある。次に見る点は利益率の回復と自己資本比率の高さの維持で、分からないことは輸入車需要や為替の影響である。順位は分野の定義に基づく規模順であり、市場シェアそのものではない。",
+     "nextCheck": "国産車販売事業と輸入車ディーラー事業の売上・利益、修理売上高、営業CFと自己資本比率の推移。",
      "sources": [
       {
        "title": "自動車販売 売上高ランキング（集計）",
        "date": "2026-12-21",
        "url": "https://media.campiapp.com/gyoukai/jidosha-hanbai/"
+      },
+      {
+       "title": "ケーユーホールディングス 2026年3月期 決算短信〔日本基準〕（連結）",
+       "date": "2026-05-13",
+       "url": "https://www2.jpx.co.jp/disc/98560/081220260512527325_tse-acedjpsm-98560-20260513398560-ixbrl.htm"
+      },
+      {
+       "title": "ケーユーホールディングス（9856）の業績・財務（有価証券報告書に基づく集計）",
+       "date": "2026-12-28",
+       "url": "https://finance.limo.media/stocks/9856/financials"
       }
      ],
-     "rank": 5
+     "rank": 5,
+     "history": [
+      {
+       "period": "2024年3月期",
+       "revenue": 1545.6,
+       "operatingProfit": 91.0,
+       "operatingMargin": 5.9,
+       "netIncome": 61.7,
+       "equityRatio": 72.9,
+       "operatingCF": 77.2
+      },
+      {
+       "period": "2025年3月期",
+       "revenue": 1599.6,
+       "operatingProfit": 91.8,
+       "operatingMargin": 5.7,
+       "netIncome": 65.3,
+       "equityRatio": 72.6,
+       "operatingCF": 73.3
+      },
+      {
+       "period": "2026年3月期",
+       "revenue": 1690.9,
+       "operatingProfit": 83.8,
+       "operatingMargin": 5.0,
+       "netIncome": 57.0,
+       "equityRatio": 72.3,
+       "operatingCF": 50.7
+      }
+     ],
+     "historyUnit": "億円",
+     "dataNote": "2026-12-28確認。数値は出典の百万円表示を億円に換算（小数第1位）し、operatingMarginは営業利益÷revenue×100で算出（小数第1位）。netIncomeは親会社株主に帰属する当期純利益。"
     }
    ]
   },
